@@ -1,6 +1,4 @@
-body{
-    display: flex;
-    justify-content: center;
+body{   
     align-items: center;
     height: 100vh;
     background-color: #f0f0f0;
@@ -10,14 +8,20 @@ div{
     height: 50px;
     background-color: #333;
     border-radius: 50%;
-    animation: move 2s linear infinite;
+    animation: move 8s linear infinite;
 }   
 @keyframes move {
     0% {
         transform: translateX(0);
     }
+    25% {
+        transform: translateX(1024px);
+    }
     50% {
-        transform: translateX(200px);
+        transform: translateX(1886px);
+    }
+    75% {
+        transform: translateX(1024px);
     }
     100% {
         transform: translateX(0);

@@ -8,6 +8,7 @@ body{
 h1{
     font-size: 3em;
     color: #333;
+    
     animation: bounce 2s ease-in-out infinite;
 }
 @keyframes bounce {
